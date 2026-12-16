@@ -1,0 +1,12 @@
+newmtl SM_TLW_Toolbox_rust
+Kd 0.32 0.17 0.1
+Ka 0.048 0.025500000000000002 0.015
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Toolbox_metal
+Kd 0.42 0.43 0.38
+Ka 0.063 0.0645 0.056999999999999995
+Ks 0.12
+Ns 18
+

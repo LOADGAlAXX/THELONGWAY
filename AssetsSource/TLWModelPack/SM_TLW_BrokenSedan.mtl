@@ -1,0 +1,36 @@
+newmtl SM_TLW_BrokenSedan_paint
+Kd 0.18 0.27 0.25
+Ka 0.027 0.0405 0.0375
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_BrokenSedan_rust
+Kd 0.32 0.17 0.1
+Ka 0.048 0.025500000000000002 0.015
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_BrokenSedan_rubber
+Kd 0.055 0.06 0.055
+Ka 0.00825 0.009 0.00825
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_BrokenSedan_metal
+Kd 0.42 0.43 0.38
+Ka 0.063 0.0645 0.056999999999999995
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_BrokenSedan_glass
+Kd 0.12 0.22 0.23
+Ka 0.018 0.033 0.0345
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_BrokenSedan_dark
+Kd 0.09 0.1 0.09
+Ka 0.0135 0.015 0.0135
+Ks 0.12
+Ns 18
+

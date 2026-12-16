@@ -1,0 +1,16 @@
+newmtl Asphalt
+Kd .1 .1 .1
+Ks 0.02 0.02 0.02
+
+newmtl Gravel
+Kd .23 .17 .11
+Ks 0.02 0.02 0.02
+
+newmtl Stripe
+Kd .72 .52 .12
+Ks 0.02 0.02 0.02
+
+newmtl Edge
+Kd .74 .71 .62
+Ks 0.02 0.02 0.02
+

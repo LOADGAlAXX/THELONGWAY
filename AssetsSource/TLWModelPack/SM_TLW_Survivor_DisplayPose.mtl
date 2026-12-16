@@ -1,0 +1,24 @@
+newmtl SM_TLW_Survivor_DisplayPose_rust
+Kd 0.32 0.17 0.1
+Ka 0.048 0.025500000000000002 0.015
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Survivor_DisplayPose_cloth
+Kd 0.3 0.26 0.2
+Ka 0.045 0.039 0.03
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Survivor_DisplayPose_skin
+Kd 0.55 0.36 0.25
+Ka 0.0825 0.054 0.0375
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Survivor_DisplayPose_dark
+Kd 0.09 0.1 0.09
+Ka 0.0135 0.015 0.0135
+Ks 0.12
+Ns 18
+

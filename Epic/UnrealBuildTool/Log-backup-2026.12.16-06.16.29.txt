@@ -1,0 +1,151 @@
+Log started at 12/16/2026 07:16:09 (2026-12-16T06:16:09Z)
+Resolved project argument /gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9/THE_LONG_WAY.uproject to /gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9/THE_LONG_WAY.uproject
+No config file at /usr/share/Unreal Engine/UnrealBuildTool/BuildConfiguration.xml
+Configuration will be read from:
+Reading configuration file from: /gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9/Saved/UnrealBuildTool/BuildConfiguration.xml
+Reading configuration file from: /gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9/Epic/UnrealEngine/Intermediate/Build/UnrealBuildTool.Env.BuildConfiguration.xml
+Log file: /gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9/Epic/UnrealBuildTool/Log.txt
+
+Setting temp directory to '/tmp/UnrealBuildTool/6de8c985'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+Unable to find valid SDK(s) for Android:
+  Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
+  Found AutoSdk Version, Required=r27c.
+        Registering build platform: Android - buildable: False
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+Linux Installed SDK(s): Version_Sdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_Sdk=v26_clang-20.1.8-rockylinux8, Version_AutoSdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_AutoSdk=
+        Registering build platform: Linux - buildable: True
+LinuxArm64 Installed SDK(s): Version_Sdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_Sdk=v26_clang-20.1.8-rockylinux8, Version_AutoSdk=v26_clang-20.1.8-rockylinux8, CurrentVersion_AutoSdk=
+        Registering build platform: LinuxArm64 - buildable: True
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WasmPlatformFactory
+Wasm emsdk: /gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Platforms/Wasm/NoEmsdk (none found; not an AutoSDK folder)
+Wasm needs emscripten 6.0.10 (emsdk). Run 'emsdk install 6.0.10' and 'emsdk activate 6.0.10', then either add --permanent to the activate (sets EMSDK for new processes) or set WASM_EMSDK_ROOT to that emsdk folder (keeps another EMSDK for other projects), and restart the editor. With AutoSDK, place it at $(UE_SDKS_ROOT)/HostLinux/Wasm/6.0.10 (or its Emscripten subfolder) and leave both unset. See Engine/Platforms/Wasm/Docs/GettingStarted.md section 2. Looked at: no emsdk (WASM_EMSDK_ROOT and EMSDK are not set; UE_SDKS_ROOT is not set) (installed version: none)
+Unable to find valid SDK(s) for Wasm:
+  Found Sdk Version, Required=6.0.10.
+  Found AutoSdk Version, Required=6.0.10.
+Wasm needs emscripten 6.0.10 (emsdk). Run 'emsdk install 6.0.10' and 'emsdk activate 6.0.10', then either add --permanent to the activate (sets EMSDK for new processes) or set WASM_EMSDK_ROOT to that emsdk folder (keeps another EMSDK for other projects), and restart the editor. With AutoSDK, place it at $(UE_SDKS_ROOT)/HostLinux/Wasm/6.0.10 (or its Emscripten subfolder) and leave both unset. See Engine/Platforms/Wasm/Docs/GettingStarted.md section 2. Looked at: no emsdk (WASM_EMSDK_ROOT and EMSDK are not set; UE_SDKS_ROOT is not set) (installed version: none)
+        Registering build platform: Wasm - buildable: False
+Command line: /gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Binaries/DotNET/UnrealBuildTool/UnrealBuildTool.dll TheLongWayEditor Linux Development "-Project=/gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9/THE_LONG_WAY.uproject" -WaitMutex -FromMsBuild -NoHotReload -NoHotReloadFromIDE
+Determining max actions to execute in parallel (6 physical cores, 12 logical cores)
+  Executing up to 6 processes, one per physical core
+  Requested 1.5 GB memory per action, 6.83 GB available: limiting max parallel actions to 4
+Using 'git status' to determine working set for adaptive non-unity build (/gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9).
+UbaStorageServer - FileMapping backing: memfd
+UbaStorageServer - Database loaded from /gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9/Saved/ubt_home/.epic/UnrealBuildAccelerator/cas/casdb (v35) in 3ms (contained 0 entries estimated to 0b/42.9gb, 0/0 files)
+UbaServer - Listening on 0.0.0.0:1345
+Skipping /gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Intermediate/Build/BuildRules/UE5Rules.dll: File is installed
+Skipping /gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Intermediate/Build/BuildRules/UE5ProgramRules.dll: File is installed
+Building UnrealEditor - TheLongWayEditor - Linux - Development
+Generated code is up to date.
+Building TheLongWayEditor...
+===== Toolchain Information =====
+Using ISPC compiler (/gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Source/ThirdParty/Intel/ISPC/bin/Linux/ispc)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20240919, LLVM 18.1.6)
+Using Clang compiler 20.1.8 (/gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++)
+  clang version 20.1.8 (github.com/llvm/llvm-project 87f0227cb60147a26a1eeb4fb06e3b505e9c7261) Target: x86_64-unknown-linux-gnu Thread model: posix InstalledDir: /gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin
+Using Clang archiver (/gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/llvm-ar)
+  LLVM (http://llvm.org/):   LLVM version 20.1.8   Optimized build.
+Using toolchain located at '/gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu'
+Using bundled libc++ standard C++ library.
+Compressing debug files
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  CPU 6 physical cores, 12 logical cores
+  Memory 15.52 GB physical, 28.76 GB/23.28 GB committed
+  UBA Storage capacity 40 GB
+  UBA RootDir /gamedisk/UnrealProjects/THE_LONG_WAY_UE5_Starter 5.9/Saved/ubt_home/.epic/UnrealBuildAccelerator
+Cache bucket 1467464353 used. Action: Compile LongWayGameMode.cpp ()
+Cache bucket 3444289189 used. Action: Link libUnrealEditor-TheLongWay.so ()
+All processes queued
+[1/4] Compile TLWHouse.cpp
+[2/4] Compile LongWayGameMode.cpp
+[3/4] Compile LongWayVehiclePawn.cpp
+[4/4] Link libUnrealEditor-TheLongWay.so
+
+Some action result store tasks did not succeed
+Total time in Unreal Build Accelerator local executor: 8.62 seconds
+Output binary: /gamedisk/UnrealEngine/Linux_Unreal_Engine_5.9.0/Engine/Binaries/Linux/UnrealEditor
+UbaStorageServer - Database saved in <1ms (0 file entries, 0 cas entries. deleted 0 dropped cas files)
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Result: Succeeded
+
+Timeline:
+[  0.359] +19.246 UnrealBuildTool
+   0.359          [  0.360]  +0.960 Main
+   0.359             0.360          [  0.391]  +0.154 XmlConfig.ReadConfigFiles()
+   0.359             0.360          [  0.551]  +0.000 FileMetadataPrefetch.QueueEngineDirectory()
+   0.359             0.360          [  0.593]  +0.081 AddTelemetry
+   0.359             0.360          [  0.682]  +0.513 SingleInstanceMutex.Acquire()
+   0.359             0.360          [  1.195]  +0.125 RegisterPlatforms
+   0.359             0.360             1.195          [  1.195]  +0.125 UEBuildPlatform.RegisterPlatforms()
+   0.359          [  1.337]  +0.045 TargetDescriptor.ParseCommandLine()
+   0.359          [  1.532]  +3.897 RulesCompiler.CreateTargetRulesAssembly()
+   0.359             1.532          [  3.199]  +1.127 EngineRulesPlugins
+   0.359             1.532          [  4.332]  +1.039 EngineRulesFetchDirs
+   0.359             1.532          [  5.371]  +0.001 Finding engine modules
+   0.359             1.532          [  5.373]  +0.001 Finding engine modules
+   0.359             1.532          [  5.375]  +0.002 Finding engine modules
+   0.359             1.532          [  5.377]  +0.001 Finding engine modules
+   0.359             1.532          [  5.379]  +0.000 Finding engine modules
+   0.359             1.532          [  5.379]  +0.003 Finding engine modules
+   0.359             1.532          [  5.382]  +0.011 Finding plugin modules
+   0.359             1.532          [  5.393]  +0.018 EngineRulesAssembly
+   0.359             1.532          [  5.412]  +0.005 ProgramRulesAssembly
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program modules
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program targets
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program modules
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program targets
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program modules
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program targets
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program modules
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program targets
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program modules
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program targets
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program modules
+   0.359             1.532             5.412          [  5.412]  +0.000 Finding program targets
+   0.359             1.532          [  5.417]  +0.011 ProjectRulesAssembly
+   0.359          [  1.557]  +0.002 Checking dependent timestamps
+   0.359          [  1.559]  +0.192 Loading makefile
+   0.359          [  1.752]  +3.624 Checking makefile validity
+   0.359             1.752          [  1.778]  +3.594 FindPlugins
+   0.359          [  2.216]  +0.135 Reading source file metadata cache
+   0.359          [  5.384]  +0.122 TargetMakefile.IsValidForSourceFiles()
+   0.359             5.384          [  5.507]  +0.000 GitWait
+   0.359          [  5.429]  +0.268 RulesAssembly.CreateTargetRules()
+   0.359          [  5.832]  +0.019 CppDependencyCache
+   0.359          [  5.848]  +0.014 CppDependencyCache
+   0.359          [  5.868]  +1.407 TheLongWayEditor Linux Development
+   0.359             5.868          [  7.279]  +0.052 UHTManifest
+   0.359             5.868          [  7.332]  +0.018 UHTExecution.UpdateTimestamps()
+   0.359          [  7.277]  +0.056 UHTWait
+   0.359          [  7.354]  +0.000 CppDependencyCache
+   0.359          [  7.355]  +3.488 Preparing ActionGraph
+   0.359             7.355          [  7.355]  +0.001 ActionGraph.CheckForConflicts
+   0.359             7.355          [  7.356]  +0.003 ActionGraph.CheckPathLengths
+   0.359             7.355          [  7.364]  +0.005 LinkActions
+   0.359             7.355             7.364          [  7.370]  +0.000 DetectActionGraphCycles
+   0.359             7.355          [  7.371]  +0.000 GatherPrerequisiteActions
+   0.359             7.355          [  7.372]  +0.000 Reading action history
+   0.359             7.355          [  7.373]  +0.000 CppDependencyCacheWait
+   0.359             7.355          [  7.375]  +3.366 GatherOutdatedActions
+   0.359             7.355             7.375          [  7.375]  +3.365 Cache individual outdated actions
+   0.359             7.355             7.375          [ 10.740]  +0.001 Cache outdated actions based on recursive prerequisites
+   0.359             7.355          [ 10.744]  +0.093 LinkActions
+   0.359             7.355            10.744          [ 10.744]  +0.000 DetectActionGraphCycles
+   0.359             7.355          [ 10.839]  +0.000 DeleteOutdatedProducedItems
+   0.359             7.355          [ 10.839]  +0.001 SaveActionHistory
+   0.359             7.355          [ 10.841]  +0.001 CreateDirectoriesForProducedItems
+   0.359          [ 10.850]  +8.627 ActionGraph.ExecuteActions()
+   0.359            10.850          [ 10.854]  +0.208 GarbageCollect
+   0.359          [ 19.477]  +0.000 Deploying targets
+   0.359          [ 19.480]  +0.000 DisconnectCache
+   0.359          [ 19.483]  +0.000 SaveCasTable
+   0.359          [ 19.484]  +0.116 Saving caches
+   0.359          [ 19.601]  +0.000 FileMetadataPrefetch.Stop()
+   0.359          [ 19.601]  +0.002 TelemetryService.FlushEvents

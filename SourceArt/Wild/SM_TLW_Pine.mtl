@@ -1,0 +1,15 @@
+newmtl SM_TLW_Pine_Bark
+Kd 0.1150 0.0650 0.0370
+Ks 0.08 0.08 0.08
+Ns 3
+
+newmtl SM_TLW_Pine_Needles
+Kd 0.0370 0.0950 0.0590
+Ks 0.08 0.08 0.08
+Ns 3
+
+newmtl SM_TLW_Pine_Growth
+Kd 0.0780 0.1580 0.0850
+Ks 0.08 0.08 0.08
+Ns 3
+

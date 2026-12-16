@@ -1,0 +1,23 @@
+newmtl TLW_House_Siding
+Kd 0.78 0.72 0.56
+Ka 0.3 0.3 0.3
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl TLW_House_Roof
+Kd 0.18 0.20 0.19
+Ka 0.3 0.3 0.3
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl TLW_House_Trim
+Kd 0.23 0.18 0.13
+Ka 0.3 0.3 0.3
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl TLW_House_Glass
+Kd 0.22 0.35 0.38
+Ka 0.3 0.3 0.3
+Ks 0.08 0.08 0.08
+Ns 16

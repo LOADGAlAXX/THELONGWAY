@@ -1,0 +1,23 @@
+newmtl TLW_Character_Fabric
+Kd 0.25 0.27 0.25
+Ka 0.3 0.3 0.3
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl TLW_Character_Skin
+Kd 0.60 0.39 0.28
+Ka 0.3 0.3 0.3
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl TLW_Character_Leather
+Kd 0.16 0.14 0.12
+Ka 0.3 0.3 0.3
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl TLW_Character_Scarf
+Kd 0.58 0.25 0.12
+Ka 0.3 0.3 0.3
+Ks 0.08 0.08 0.08
+Ns 16

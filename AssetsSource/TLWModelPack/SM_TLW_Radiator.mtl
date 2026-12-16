@@ -1,0 +1,12 @@
+newmtl SM_TLW_Radiator_metal
+Kd 0.42 0.43 0.38
+Ka 0.063 0.0645 0.056999999999999995
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Radiator_dark
+Kd 0.09 0.1 0.09
+Ka 0.0135 0.015 0.0135
+Ks 0.12
+Ns 18
+

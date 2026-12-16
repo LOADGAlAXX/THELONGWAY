@@ -1,0 +1,15 @@
+newmtl SM_TLW_Oak_Bark
+Kd 0.1400 0.0850 0.0440
+Ks 0.08 0.08 0.08
+Ns 3
+
+newmtl SM_TLW_Oak_Leaves
+Kd 0.1120 0.1720 0.0420
+Ks 0.08 0.08 0.08
+Ns 3
+
+newmtl SM_TLW_Oak_Growth
+Kd 0.2020 0.2650 0.0640
+Ks 0.08 0.08 0.08
+Ns 3
+

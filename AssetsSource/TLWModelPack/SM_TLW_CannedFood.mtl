@@ -1,0 +1,18 @@
+newmtl SM_TLW_CannedFood_metal
+Kd 0.42 0.43 0.38
+Ka 0.063 0.0645 0.056999999999999995
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_CannedFood_food
+Kd 0.54 0.42 0.18
+Ka 0.081 0.063 0.027
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_CannedFood_label
+Kd 0.72 0.64 0.43
+Ka 0.108 0.096 0.0645
+Ks 0.12
+Ns 18
+

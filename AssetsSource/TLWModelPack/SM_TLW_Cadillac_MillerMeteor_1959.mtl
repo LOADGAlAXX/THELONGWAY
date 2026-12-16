@@ -1,0 +1,54 @@
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_rubber
+Kd 0.055 0.06 0.055
+Ka 0.00825 0.009 0.00825
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_metal
+Kd 0.42 0.43 0.38
+Ka 0.063 0.0645 0.056999999999999995
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_glass
+Kd 0.12 0.22 0.23
+Ka 0.018 0.033 0.0345
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_dark
+Kd 0.09 0.1 0.09
+Ka 0.0135 0.015 0.0135
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_cadillac_red
+Kd 0.36 0.1 0.07
+Ka 0.054 0.015 0.0105
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_ivory
+Kd 0.65 0.59 0.45
+Ka 0.0975 0.0885 0.0675
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_chrome
+Kd 0.58 0.6 0.56
+Ka 0.087 0.09 0.084
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_whitewall
+Kd 0.68 0.65 0.56
+Ka 0.10200000000000001 0.0975 0.084
+Ks 0.12
+Ns 18
+
+newmtl SM_TLW_Cadillac_MillerMeteor_1959_tail_lamp
+Kd 0.47 0.035 0.02
+Ka 0.0705 0.00525 0.003
+Ks 0.12
+Ns 18
+
